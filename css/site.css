@@ -464,3 +464,6 @@ footer.foot .foot-nav a { letter-spacing: 0; padding: 8px 6px; }
 /* ---------- V33: contact note colour automatic (light text on dark) so it is clear ---------- */
 .contact-note { color: var(--ink); }
 .contact-note a { color: inherit; text-decoration: underline; }
+
+/* ---------- V34: TOP link lines up with the copyright on the right edge ---------- */
+footer.foot .foot-top { margin-right: -12px; }
